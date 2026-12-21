@@ -1,5 +1,7 @@
 # MahaGen: Generative Molecular Design via Multi-Objective RL and VGAE Gating
 
+MahaGen began with a plot we kept looking for in the literature. For a representative sample of generated molecules, we wanted to see predicted property values on one axis and values calculated using density functional theory (DFT) on the other. **Would the highest-scoring candidates still fall close to the diagonal?** That question led us to explore whether guiding the search toward regions of chemical space well represented in the training data could make molecular optimization more reliable. We hope more researchers will share these parity plots, including the points far from the diagonal, and make reliability a central measure of progress in generative molecular design.
+
 This repository contains the official implementation of our framework for targeted molecular design. It leverages a Stack-Augmented RNN sequence generator (operating on SELFIES) fine-tuned via Multi-Objective Reinforcement Learning (RL). To ensure chemical validity and adherence to the target chemical space, the RL agent is constrained by a Variational Graph Autoencoder (VGAE) acting as a latent-space gatekeeper.
 
 # 🌟 Key Features

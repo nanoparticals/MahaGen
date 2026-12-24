@@ -4,6 +4,29 @@ MahaGen began with a plot I kept looking for in the literature. For a representa
 
 This repository contains the official implementation of our framework for targeted molecular design. It leverages a Stack-Augmented RNN sequence generator (operating on SELFIES) fine-tuned via Multi-Objective Reinforcement Learning (RL). To ensure chemical validity and adherence to the target chemical space, the RL agent is constrained by a Variational Graph Autoencoder (VGAE) acting as a latent-space gatekeeper.
 
+## 📄 Paper and Citation
+
+**[MahaGen: The Framework of Trust-Region Exploration with Mahalanobis Distance for Generative Molecular Design](https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01642/5499777/MahaGen-The-Framework-of-Trust-Region-Exploration)**
+
+Xuewei Hao and Youyong Li · *JACS Au* · DOI: [10.1021/jacsau.6c01642](https://doi.org/10.1021/jacsau.6c01642)
+
+If you use MahaGen in your research or build upon it, please cite the original paper. Citation metadata is available in [CITATION.cff](CITATION.cff).
+
+```bibtex
+@article{Hao_MahaGen,
+  author  = {Hao, Xuewei and Li, Youyong},
+  title   = {{MahaGen}: The Framework of Trust-Region Exploration with Mahalanobis Distance for Generative Molecular Design},
+  journal = {JACS Au},
+  doi     = {10.1021/jacsau.6c01642}
+}
+```
+
+## 📜 License
+
+MahaGen's original contributions are released under the [MahaGen Noncommercial Research License v1.0](LICENSE). Academic and noncommercial research, educational use, modification, and redistribution are welcome under the license terms. **Commercial use, including commercial use of modified versions, requires prior written permission from Xuewei Hao and any other applicable rights holders.** For commercial licensing inquiries, please [contact the project through GitHub Issues](https://github.com/nanoparticals/MahaGen/issues).
+
+Please retain the original notices and cite the paper in publications and other public research outputs. Third-party materials remain under their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 # 🌟 Key Features
 Robust Representation: Utilizes SELFIES for 100% chemically valid sequence generation.
 

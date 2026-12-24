@@ -8,7 +8,7 @@ This repository contains the official implementation of our framework for target
 
 **[MahaGen: The Framework of Trust-Region Exploration with Mahalanobis Distance for Generative Molecular Design](https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01642/5499777/MahaGen-The-Framework-of-Trust-Region-Exploration)**
 
-Xuewei Hao and Youyong Li · *JACS Au* · DOI: [10.1021/jacsau.6c01642](https://doi.org/10.1021/jacsau.6c01642)
+Xuewei Hao and Youyong Li · *JACS Au* (2026; published online December 24, 2026) · DOI: [10.1021/jacsau.6c01642](https://doi.org/10.1021/jacsau.6c01642)
 
 If you use MahaGen in your research or build upon it, please cite the original paper. Citation metadata is available in [CITATION.cff](CITATION.cff).
 
@@ -17,6 +17,7 @@ If you use MahaGen in your research or build upon it, please cite the original p
   author  = {Hao, Xuewei and Li, Youyong},
   title   = {{MahaGen}: The Framework of Trust-Region Exploration with Mahalanobis Distance for Generative Molecular Design},
   journal = {JACS Au},
+  year    = {2026},
   doi     = {10.1021/jacsau.6c01642}
 }
 ```

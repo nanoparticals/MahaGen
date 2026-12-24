@@ -1,0 +1,57 @@
+MahaGen Noncommercial Research License, Version 1.0
+
+Copyright (c) 2026 the MahaGen authors and contributors.
+All rights not expressly granted below are reserved.
+
+1. Scope
+This license applies to the original MahaGen software and documentation in
+this repository insofar as the MahaGen rights holders have authority to
+license them ("MahaGen Materials"). Third-party code, datasets, checkpoints,
+and other materials subject to separate terms remain under their respective
+licenses. This license does not restrict rights granted independently by
+third-party licensors. See THIRD_PARTY_NOTICES.md.
+
+2. Noncommercial permission
+Subject to this license, permission is granted free of charge, on a
+worldwide, non-exclusive basis, to use, copy, run, study, modify, and
+redistribute the MahaGen Materials and modifications of them solely for
+noncommercial purposes, including academic research, education, and
+noncommercial collaborative research and development.
+
+3. Commercial use
+No commercial license is granted. Commercial use includes use primarily
+intended for commercial advantage or monetary compensation, such as
+commercial research and development, product or service development,
+paid services, or incorporation into a commercial product or platform.
+Commercial use of the MahaGen Materials, including commercial use of
+modified versions, requires prior written permission from Xuewei Hao and
+any other applicable rights holders. Requests may be initiated through
+https://github.com/nanoparticals/MahaGen/issues.
+Submission of a request does not constitute permission.
+
+4. Attribution, citation, and redistribution
+Copies and substantial portions of the MahaGen Materials, including
+modified or redistributed versions, must retain this license, applicable
+copyright and third-party notices, and the article reference below.
+Modified versions must clearly identify material changes and may not
+grant broader rights to the original MahaGen Materials than this license.
+Publications, presentations, reports, and other publicly disseminated
+research outputs that use MahaGen must credit and cite the original paper:
+
+Xuewei Hao and Youyong Li.
+MahaGen: The Framework of Trust-Region Exploration with Mahalanobis
+Distance for Generative Molecular Design. JACS Au.
+DOI: 10.1021/jacsau.6c01642
+https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01642/5499777/MahaGen-The-Framework-of-Trust-Region-Exploration
+
+5. Termination
+The permissions under this license terminate upon violation of its terms.
+Any separate written permission is governed by its own terms.
+
+6. Disclaimer
+THE MAHAGEN MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHORS AND CONTRIBUTORS
+SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THE MAHAGEN MATERIALS.

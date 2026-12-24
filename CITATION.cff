@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use MahaGen in your research, please cite the following article."
+title: "MahaGen"
+type: software
+authors:
+  - family-names: Hao
+    given-names: Xuewei
+  - family-names: Li
+    given-names: Youyong
+repository-code: "https://github.com/nanoparticals/MahaGen"
+preferred-citation:
+  type: article
+  title: "MahaGen: The Framework of Trust-Region Exploration with Mahalanobis Distance for Generative Molecular Design"
+  authors:
+    - family-names: Hao
+      given-names: Xuewei
+    - family-names: Li
+      given-names: Youyong
+  journal: "JACS Au"
+  doi: "10.1021/jacsau.6c01642"
+  url: "https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01642/5499777/MahaGen-The-Framework-of-Trust-Region-Exploration"
